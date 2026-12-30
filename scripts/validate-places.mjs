@@ -2,8 +2,8 @@
  * 校验 places.json 是否还能被地图引擎正常吃进去。
  *
  * 检查项：
- * - 正好 90 条主地点（t72 台东归组 + 崂山点后；若你故意增删，改下面的期望数量）
- * - id 全局唯一（含 candidates）；当前期望 126 个 id
+ * - 正好 98 条主地点（t72 后 + Eatdrinkeatdrink 8 店；若你故意增删，改下面的期望数量）
+ * - id 全局唯一（含 candidates）；当前期望 134 个 id
  * - category / precision 落在允许枚举内（候选可选自带 category）
  * - 非 pending、且未 hideDot 的点必须有 lat/lon
  *
@@ -26,8 +26,8 @@ function fail(msg) {
   errors += 1
 }
 
-const EXPECTED_PLACE_COUNT = 90
-const EXPECTED_ID_COUNT = 126
+const EXPECTED_PLACE_COUNT = 98
+const EXPECTED_ID_COUNT = 134
 
 if (!Array.isArray(places) || places.length !== EXPECTED_PLACE_COUNT) {
   fail(`expected ${EXPECTED_PLACE_COUNT} places, got ${places?.length}`)
